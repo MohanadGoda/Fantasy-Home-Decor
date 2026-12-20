@@ -158,7 +158,8 @@ java Main
 ### 🔑 Login Data
 
 Each role logs in with a **username** and **password**:
-> **Tip:** In the web version, each login screen has an **i** button that shows the Admin, User, and Player accounts you can log in with.
+> [!CAUTION]
+> Each login screen has an **i** button that shows the Admin, User, and Player accounts you can log in with.
 
 | Role | Where the account comes from |
 | --- | --- |
