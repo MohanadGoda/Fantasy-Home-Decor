@@ -1,0 +1,10 @@
+14|Youssef|8492
+27|Salma|5103
+33|Omar|7621
+48|Nour|3945
+52|Karim|6180
+67|Farida|2059
+74|Tarek|9314
+81|Mariam|4728
+88|Ziad|1563
+95|Hana|8207

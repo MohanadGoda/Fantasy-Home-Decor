@@ -1,0 +1,6 @@
+1|IKEA
+2|HomeCentre
+3|ZaraHome
+4|WestElm
+5|PotteryBarn
+6|Crate&Barrel
