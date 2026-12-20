@@ -4,7 +4,7 @@
 
 **A Store Management, Shopping, Auction & Competition System**
 
-Fantasy Home Décor is a complete management and shopping system combining store administration, product transactions, dynamic pricing, live auctions, and player competitions. It is implemented as both a **Java console application** and a **self-contained [interactive web app](index.html)**.
+Fantasy Home Décor is a complete management and shopping system combining store administration, product transactions, dynamic pricing, live auctions, and player competitions. It is implemented as both a **Java console application** and a 🌐 **[Live Demo](https://mohanadgoda.github.io/Fantasy-Home-Decor/)**.
 
 ---
 
@@ -108,8 +108,9 @@ Fantasy Home Decor/
 
 **Steps:**
 
-1. Open `index.html` directly in your browser.
-2. All sample data is already embedded, so you can explore every menu immediately.
+1. Open the live version: https://mohanadgoda.github.io/Fantasy-Home-Decor/
+2. Or open `index.html` directly in your browser.
+3. All sample data is already embedded, so you can explore every menu immediately.
 
 ### <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/vscode/vscode-original.svg" alt="VS Code" width="24" height="24" align="absmiddle"> Run from Visual Studio Code
 
@@ -136,13 +137,13 @@ Fantasy Home Decor/
 1. Clone the repository:
 
 ```bash
-git clone https://github.com/YOUR-USERNAME/YOUR-REPO-NAME.git
+git clone https://github.com/MohanadGoda/Fantasy-Home-Decor.git
 ```
 
 2. Navigate to the source code folder:
 
 ```bash
-cd "YOUR-REPO-NAME/source code"
+cd "Fantasy-Home-Decor/source code"
 ```
 
 3. Compile and run the project:
@@ -157,6 +158,7 @@ java Main
 ### 🔑 Login Data
 
 Each role logs in with a **username** and **password**:
+> **Tip:** In the web version, each login screen has an **i** button that shows the Admin, User, and Player accounts you can log in with.
 
 | Role | Where the account comes from |
 | --- | --- |
